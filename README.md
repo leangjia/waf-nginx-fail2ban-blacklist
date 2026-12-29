@@ -4,8 +4,8 @@
 
 ## 本次快照 / Snapshot
 
-- **截止时间日期 / Cutoff date**: **2026-12-29 15:21 CST**（2026-12-29 07:21 UTC）
-- **封禁数量 / Total banned IPs**: **4845**（IPv4 4845 / IPv6 0）
+- **截止时间日期 / Cutoff date**: **2026-12-29 23:18 CST**（2026-12-29 15:18 UTC）
+- **封禁数量 / Total banned IPs**: **5055**（IPv4 5055 / IPv6 0）
 - **同步频率 / Update cadence**: 按需手动同步（Web 管理后台“同步 GitHub”）
 - 受信任 IP、私网、回环、链路本地与元数据网段已排除（发布前二次校验）；数据来自本机 nftables 永久黑名单。
 
